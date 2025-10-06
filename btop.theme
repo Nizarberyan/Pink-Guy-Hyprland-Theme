@@ -1,0 +1,82 @@
+# Theme: tokyo-night (adapted to extracted wallpaper palette)
+# Generated from extracted palette: #F9A4CC, #B2366A, #DE6389, #B94A28, #D48C29, #736E34, #652D2E, #FCECD7
+
+# Main bg
+theme[main_bg]="#652D2E"
+
+# Main text color
+theme[main_fg]="#FCECD7"
+
+# Title color for boxes
+theme[title]="#FCECD7"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#DE6389"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#B2366A"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#FCECD7"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#736E34"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#DE6389"
+
+# Cpu box outline color
+theme[cpu_box]="#B2366A"
+
+# Memory/disks box outline color
+theme[mem_box]="#B2366A"
+
+# Net up/down box outline color
+theme[net_box]="#B2366A"
+
+# Processes box outline color
+theme[proc_box]="#B2366A"
+
+# Box divider line and small boxes line color
+theme[div_line]="#736E34"
+
+# Temperature graph colors (start → mid → end)
+theme[temp_start]="#736E34"
+theme[temp_mid]="#D48C29"
+theme[temp_end]="#B94A28"
+
+# CPU graph colors
+theme[cpu_start]="#736E34"
+theme[cpu_mid]="#D48C29"
+theme[cpu_end]="#B94A28"
+
+# Mem/Disk free meter
+theme[free_start]="#736E34"
+theme[free_mid]="#D48C29"
+theme[free_end]="#B94A28"
+
+# Mem/Disk cached meter
+theme[cached_start]="#736E34"
+theme[cached_mid]="#D48C29"
+theme[cached_end]="#B94A28"
+
+# Mem/Disk available meter
+theme[available_start]="#736E34"
+theme[available_mid]="#D48C29"
+theme[available_end]="#B94A28"
+
+# Mem/Disk used meter
+theme[used_start]="#736E34"
+theme[used_mid]="#D48C29"
+theme[used_end]="#B94A28"
+
+# Download graph colors
+theme[download_start]="#736E34"
+theme[download_mid]="#D48C29"
+theme[download_end]="#B94A28"
+
+# Upload graph colors
+theme[upload_start]="#736E34"
+theme[upload_mid]="#D48C29"
+theme[upload_end]="#B94A28"
+

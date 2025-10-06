@@ -1,0 +1,29 @@
+[colors]
+[colors.primary]
+background = '#652D2E' # theme bg (dark maroon)
+foreground = '#FCECD7' # theme fg (cream)
+
+# Normal colors
+[colors.normal]
+black = '#652D2E'   # base/dark
+red = '#B94A28'     # warm (brown-red)
+green = '#736E34'   # muted / olive
+yellow = '#D48C29'  # warm gold
+blue = '#B2366A'    # deep magenta (used as 'blue' in palette)
+magenta = '#DE6389' # rose / accent
+cyan = '#F9A4CC'    # pale pink / light
+white = '#FCECD7'   # fg (cream)
+
+# Bright colors
+[colors.bright]
+black = '#736E34'   # muted (used as bright black)
+red = '#DE6389'     # brighter accent (rose)
+green = '#736E34'   # same muted (or replace with a tint if you want)
+yellow = '#D48C29'  # warm gold (bright)
+blue = '#F9A4CC'    # pale pink as bright blue
+magenta = '#F9A4CC' # pale pink as bright magenta (or swap with blue)
+cyan = '#F9A4CC'    # pale pink (bright cyan)
+white = '#FCECD7'   # fg
+
+[colors.selection]
+background = '#DE6389' # selection uses main accent (rose)

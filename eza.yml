@@ -1,0 +1,104 @@
+# eza theme adapted to extracted wallpaper palette
+colourful: true
+
+filekinds:
+  normal: { foreground: "#FCECD7" }        # FG
+  directory: { foreground: "#B2366A" }     # ACCENT2
+  symlink: { foreground: "#F9A4CC" }       # LIGHT
+  pipe: { foreground: "#736E34" }          # MUTED
+  block_device: { foreground: "#D48C29" }  # ACCENT3 (warm gold)
+  char_device: { foreground: "#D48C29" }   # ACCENT3
+  socket: { foreground: "#736E34" }        # MUTED
+  special: { foreground: "#DE6389" }       # ACCENT1
+  executable: { foreground: "#B94A28" }    # WARM
+  mount_point: { foreground: "#F9A4CC" }   # LIGHT
+
+perms:
+  user_read: { foreground: "#F9A4CC" }          # LIGHT
+  user_write: { foreground: "#DE6389" }         # ACCENT1
+  user_execute_file: { foreground: "#B94A28" }  # WARM
+  user_execute_other: { foreground: "#B94A28" } # WARM
+  group_read: { foreground: "#F9A4CC" }         # LIGHT
+  group_write: { foreground: "#D48C29" }        # ACCENT3
+  group_execute: { foreground: "#B94A28" }      # WARM
+  other_read: { foreground: "#F9A4CC" }         # LIGHT
+  other_write: { foreground: "#B2366A" }        # ACCENT2
+  other_execute: { foreground: "#B94A28" }      # WARM
+  special_user_file: { foreground: "#B2366A" }  # ACCENT2
+  special_other: { foreground: "#B94A28" }      # WARM
+  attribute: { foreground: "#736E34" }          # MUTED
+
+size:
+  major: { foreground: "#F9A4CC" }       # LIGHT
+  minor: { foreground: "#DE6389" }       # ACCENT1
+  number_byte: { foreground: "#FCECD7" } # FG
+  number_kilo: { foreground: "#F9A4CC" } # LIGHT
+  number_mega: { foreground: "#F9A4CC" } # LIGHT
+  number_giga: { foreground: "#D48C29" } # ACCENT3
+  number_huge: { foreground: "#B2366A" } # ACCENT2
+  unit_byte: { foreground: "#FCECD7" }   # FG
+  unit_kilo: { foreground: "#F9A4CC" }   # LIGHT
+  unit_mega: { foreground: "#F9A4CC" }   # LIGHT
+  unit_giga: { foreground: "#D48C29" }   # ACCENT3
+  unit_huge: { foreground: "#B2366A" }   # ACCENT2
+
+users:
+  user_you: { foreground: "#B2366A" }    # ACCENT2
+  user_root: { foreground: "#DE6389" }   # ACCENT1
+  user_other: { foreground: "#F9A4CC" }  # LIGHT
+  group_yours: { foreground: "#F9A4CC" } # LIGHT
+  group_root: { foreground: "#DE6389" }  # ACCENT1
+  group_other: { foreground: "#FCECD7" } # FG
+
+links:
+  normal: { foreground: "#F9A4CC" }         # LIGHT
+  multi_link_file: { foreground: "#F9A4CC" }# LIGHT
+
+git:
+  new: { foreground: "#B94A28" }        # WARM (new files -> noticeable)
+  modified: { foreground: "#DE6389" }   # ACCENT1
+  deleted: { foreground: "#B94A28" }    # WARM
+  renamed: { foreground: "#F9A4CC" }    # LIGHT
+  typechange: { foreground: "#F9A4CC" } # LIGHT
+  ignored: { foreground: "#736E34" }    # MUTED
+  conflicted: { foreground: "#D48C29" } # ACCENT3
+
+git_repo:
+  branch_main: { foreground: "#736E34" } # MUTED
+  branch_other: { foreground: "#F9A4CC" }# LIGHT
+  git_clean: { foreground: "#652D2E" }   # BG (subtle)
+  git_dirty: { foreground: "#DE6389" }   # ACCENT1
+
+security_context:
+  colon: { foreground: "#736E34" }   # MUTED
+  user: { foreground: "#736E34" }    # MUTED
+  role: { foreground: "#F9A4CC" }    # LIGHT
+  typ: { foreground: "#B2366A" }     # ACCENT2
+  range: { foreground: "#DE6389" }   # ACCENT1
+
+file_type:
+  image: { foreground: "#F9A4CC" }       # LIGHT
+  video: { foreground: "#FCECD7" }       # FG
+  music: { foreground: "#736E34" }       # MUTED
+  lossless: { foreground: "#736E34" }    # MUTED
+  crypto: { foreground: "#B94A28" }      # WARM
+  document: { foreground: "#FCECD7" }    # FG
+  compressed: { foreground: "#D48C29" }  # ACCENT3
+  temp: { foreground: "#736E34" }        # MUTED
+  compiled: { foreground: "#736E34" }    # MUTED
+  build: { foreground: "#B2366A" }       # ACCENT2
+  source: { foreground: "#DE6389" }      # ACCENT1
+
+punctuation: { foreground: "#736E34" }
+date: { foreground: "#D48C29" }
+inode: { foreground: "#736E34" }
+blocks: { foreground: "#736E34" }
+header: { foreground: "#FCECD7" }
+octal: { foreground: "#D48C29" }
+flags: { foreground: "#DE6389" }
+
+symlink_path: { foreground: "#F9A4CC" }
+control_char: { foreground: "#D48C29" }
+broken_symlink: { foreground: "#B94A28" }
+broken_path_overlay: { foreground: "#B94A28" }
+
