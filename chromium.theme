@@ -1,1 +1,4 @@
-26,27,38
+101,45,46   # background → #652D2E
+252,236,215 # foreground/text → #FCECD7
+222,99,137  # accent → #DE6389
+
